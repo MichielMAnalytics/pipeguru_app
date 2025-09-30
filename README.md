@@ -53,6 +53,7 @@ For organizations that need extra service for its teams, [get in touch](https://
 
 - [Why Penpot](#why-penpot)
 - [Getting Started](#getting-started)
+- [Development Setup](#development-setup)
 - [Community](#community)
 - [Contributing](#contributing)
 - [Resources](#resources)
@@ -94,6 +95,93 @@ Penpot brings design systems to code-minded teams: a single source of truth with
 Penpot is the only design & prototype platform that is deployment agnostic. You can use it in our [SAAS](https://design.penpot.app) or deploy it anywhere.
 
 Learn how to install it with Docker, Kubernetes, Elestio or other options on [our website](https://penpot.app/self-host).
+
+## Development Setup ##
+
+This repository (`pipeguru_app`) is a fork of the original Penpot project for custom development and webhook integration features.
+
+### Repository Setup ###
+
+This repository has two remotes configured:
+- `origin` → Original Penpot repository (for pulling upstream updates)
+- `pipeguru` → This fork (for pushing custom changes)
+
+**To clone and set up this repository:**
+
+```bash
+# Clone this repository
+git clone https://github.com/MichielMAnalytics/pipeguru_app.git
+cd pipeguru_app
+
+# Add the original Penpot repository as upstream
+git remote add origin https://github.com/penpot/penpot.git
+
+# Verify remotes
+git remote -v
+```
+
+### Development Installation ###
+
+**Prerequisites:**
+- Docker and Docker Compose
+- Git
+
+**Quick Start:**
+
+```bash
+# 1. Pull development containers
+./manage.sh pull-devenv
+
+# 2. Start development environment (interactive tmux session)
+./manage.sh run-devenv
+```
+
+This command automatically starts a tmux session with multiple development servers:
+- **Window 0**: Frontend watch (`yarn run watch`)
+- **Window 1**: Frontend shadow (`yarn run watch:app`) 
+- **Window 2**: Frontend storybook (`yarn run watch:storybook`)
+- **Window 3**: Exporter service
+- **Window 4**: Backend development server
+
+Navigate between tmux windows using `Ctrl+b` then `0-4` or use `Ctrl+b` then `n`/`p` for next/previous.
+
+**Access the application:**
+- Frontend: `http://localhost:3448` (Shadow-CLJS dashboard)
+- Main Application: Check container logs for the actual app port
+- Storybook: `http://localhost:6006`
+
+**Development Commands:**
+
+```bash
+# Frontend development
+cd frontend/
+yarn watch:app              # Watch with hot reload (main dev command)
+yarn build:app              # Build for production
+yarn test                   # Run tests
+yarn fmt:clj                # Format ClojureScript code
+yarn lint:clj               # Lint ClojureScript code
+
+# Backend development
+cd backend/
+./scripts/repl              # Start Clojure REPL
+yarn fmt:clj                # Format Clojure code
+yarn lint:clj               # Lint Clojure code
+
+# Environment management
+./manage.sh stop-devenv     # Stop containers
+./manage.sh drop-devenv     # Clean up containers and volumes
+```
+
+**Staying Updated:**
+
+```bash
+# Pull latest changes from original Penpot
+git pull origin develop
+
+# Push your changes to this fork
+git push pipeguru develop
+```
+
 <br />
 
 <p align="center">
