@@ -61,7 +61,8 @@
     ["/fonts"                :dashboard-fonts]
     ["/fonts/providers"      :dashboard-font-providers]
     ["/libraries"            :dashboard-libraries]
-    ["/files"                :dashboard-files]]
+    ["/files"                :dashboard-files]
+    ["/experiments"          :dashboard-experiments]]
 
    ["/dashboard/team/:team-id"
     ["/members"              :dashboard-legacy-team-members]
@@ -73,6 +74,7 @@
     ["/fonts"                :dashboard-legacy-fonts]
     ["/fonts/providers"      :dashboard-legacy-font-providers]
     ["/libraries"            :dashboard-legacy-libraries]
+    ["/experiments"          :dashboard-legacy-experiments]
     ["/projects/:project-id" :dashboard-legacy-files]]
 
    ["/workspace" :workspace]

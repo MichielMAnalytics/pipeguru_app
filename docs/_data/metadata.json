@@ -1,9 +1,9 @@
 {
   "title": "Help center",
   "url": "https://docs.penpot.app/",
-  "description": "Design freedom for teams.",
+  "description": "Boost in-app growth experiments..",
   "feed": {
-    "subtitle": "Penpot: design freedom for teams.",
+    "subtitle": "Pipeguru: Boost in-app growth experiments..",
     "filename": "feed.xml",
     "path": "/feed/feed.xml",
     "id": "https://docs.penpot.app/"
@@ -13,7 +13,7 @@
     "url": "https://docs.penpot.app/feed/feed.json"
   },
   "author": {
-    "name": "Penpot",
+    "name": "Pipeguru",
     "email": "hello@penpot.app",
     "url": "https://penpot.app"
   },

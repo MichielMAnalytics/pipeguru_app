@@ -306,6 +306,21 @@
       (let [team-id (or team-id (:current-team-id state))]
         (rx/of (rt/nav :dashboard-fonts {:team-id team-id}))))))
 
+(defn go-to-dashboard-experiments
+  [& {:keys [project-id team-id] :as options}]
+  (ptk/reify ::go-to-dashboard-experiments
+    ptk/WatchEvent
+    (watch [_ state _]
+      (let [profile    (get state :profile)
+            team-id    (or team-id (:current-team-id state))
+            project-id (if (= project-id :default)
+                         (:default-project-id profile)
+                         project-id)
+
+            params     {:team-id team-id
+                        :project-id project-id}]
+        (rx/of (rt/nav :dashboard-experiments params options))))))
+
 (defn go-to-dashboard-recent
   [& {:keys [team-id] :as options}]
   (ptk/reify ::go-to-dashboard-recent

@@ -29,6 +29,7 @@
    [app.main.ui.dashboard.sidebar :refer [sidebar*]]
    [app.main.ui.dashboard.team :refer [team-settings-page* team-members-page* team-invitations-page* webhooks-page*]]
    [app.main.ui.dashboard.templates :refer [templates-section*]]
+   [app.main.ui.dashboard.experiments :refer [experiments-page*]]
    [app.main.ui.hooks :as hooks]
    [app.main.ui.modal :refer [modal-container*]]
    [app.main.ui.workspace.plugins]
@@ -127,6 +128,16 @@
        :dashboard-libraries
        [:> libraries-page* {:team team
                             :default-project default-project}]
+
+       :dashboard-experiments
+       (when project
+         [:> experiments-page* {:team team
+                                :project project}])
+
+       :dashboard-legacy-experiments
+       (when project
+         [:> experiments-page* {:team team
+                                :project project}])
 
        :dashboard-members
        [:> team-members-page* {:team team :profile profile}]

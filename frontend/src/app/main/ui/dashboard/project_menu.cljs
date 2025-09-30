@@ -83,6 +83,10 @@
         (mf/use-fn
          (fn [] (when (fn? on-import) (on-import))))
 
+        on-import-github
+        (fn []
+          (st/emit! (ntf/info (tr "dashboard.import-github-coming-soon"))))
+
         options
         [(when-not (:is-default project)
            {:name   (tr "labels.rename")
@@ -109,6 +113,10 @@
            {:name    (tr "dashboard.import")
             :id      "file-import"
             :handler on-import-files})
+         (when (some? on-import)
+           {:name    (tr "dashboard.import-github")
+            :id      "github-import"
+            :handler on-import-github})
          (when-not (:is-default project)
            {:name :separator})
          (when-not (:is-default project)

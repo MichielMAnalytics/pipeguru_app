@@ -606,6 +606,7 @@
         projects?   (= section :dashboard-recent)
         fonts?      (= section :dashboard-fonts)
         libs?       (= section :dashboard-libraries)
+        experiments? (= section :dashboard-experiments)
         drafts?     (and (= section :dashboard-files)
                          (= (:id project) default-project-id))
         container   (mf/use-ref nil)
@@ -615,6 +616,18 @@
 
         go-projects
         (mf/use-fn #(st/emit! (dcm/go-to-dashboard-recent)))
+
+        go-experiments
+        (mf/use-fn
+         (mf/deps team-id default-project-id)
+         (fn []
+           (st/emit! (dcm/go-to-dashboard-experiments :team-id team-id :project-id default-project-id))))
+
+        go-experiments-with-key
+        (mf/use-fn
+         (mf/deps team-id default-project-id)
+         (fn []
+           (st/emit! (dcm/go-to-dashboard-experiments :team-id team-id :project-id default-project-id))))
 
         go-projects-with-key
         (mf/use-fn
@@ -722,7 +735,14 @@
          [:& link {:action go-drafts
                    :class (stl/css :sidebar-link)
                    :keyboard-action go-drafts-with-key}
-          [:span {:class (stl/css :element-title)} (tr "labels.drafts")]]]]]
+          [:span {:class (stl/css :element-title)} (tr "labels.drafts")]]]
+
+        [:li {:class (stl/css-case :current experiments?
+                                   :sidebar-nav-item true)}
+         [:& link {:action go-experiments
+                   :class (stl/css :sidebar-link)
+                   :keyboard-action go-experiments-with-key}
+          [:span {:class (stl/css :element-title)} (tr "labels.experiments")]]]]]
 
 
       [:div {:class (stl/css :sidebar-content-section)}
@@ -1008,41 +1028,41 @@
        [:li {:class (stl/css :profile-separator)}]
 
 
-       [:> dropdown-menu-item* {:class (stl/css-case :profile-dropdown-item true)
-                                :on-click    on-menu-click
-                                :on-key-down (fn [event]
-                                               (when (kbd/enter? event)
-                                                 (on-menu-click event)))
-                                :on-pointer-enter on-menu-click
-                                :data-testid "help-learning"
-                                :id          "help-learning"}
-        [:span {:class (stl/css :item-name)} (tr "labels.help-learning")]
-        [:> icon* {:icon-id i/arrow :class (stl/css :open-arrow)}]]
+       ;; [:> dropdown-menu-item* {:class (stl/css-case :profile-dropdown-item true)
+       ;;                          :on-click    on-menu-click
+       ;;                          :on-key-down (fn [event]
+       ;;                                         (when (kbd/enter? event)
+       ;;                                           (on-menu-click event)))
+       ;;                          :on-pointer-enter on-menu-click
+       ;;                          :data-testid "help-learning"
+       ;;                          :id          "help-learning"}
+       ;;  [:span {:class (stl/css :item-name)} (tr "labels.help-learning")]
+       ;;  [:> icon* {:icon-id i/arrow :class (stl/css :open-arrow)}]]
 
-       [:> dropdown-menu-item* {:class (stl/css-case :profile-dropdown-item true)
-                                :on-click    on-menu-click
-                                :on-key-down (fn [event]
-                                               (when (kbd/enter? event)
-                                                 (on-menu-click event)))
-                                :on-pointer-enter on-menu-click
-                                :data-testid "community-contributions"
-                                :id          "community-contributions"}
-        [:span {:class (stl/css :item-name)} (tr "labels.community-contributions")]
-        [:> icon* {:icon-id i/arrow :class (stl/css :open-arrow)}]]
+       ;; [:> dropdown-menu-item* {:class (stl/css-case :profile-dropdown-item true)
+       ;;                          :on-click    on-menu-click
+       ;;                          :on-key-down (fn [event]
+       ;;                                         (when (kbd/enter? event)
+       ;;                                           (on-menu-click event)))
+       ;;                          :on-pointer-enter on-menu-click
+       ;;                          :data-testid "community-contributions"
+       ;;                          :id          "community-contributions"}
+       ;;  [:span {:class (stl/css :item-name)} (tr "labels.community-contributions")]
+       ;;  [:> icon* {:icon-id i/arrow :class (stl/css :open-arrow)}]]
 
-       [:> dropdown-menu-item* {:class (stl/css-case :profile-dropdown-item true)
-                                :on-click    on-menu-click
-                                :on-key-down (fn [event]
-                                               (when (kbd/enter? event)
-                                                 (on-menu-click event)))
-                                :on-pointer-enter on-menu-click
-                                :data-testid "about-penpot"
-                                :id          "about-penpot"}
+       ;; [:> dropdown-menu-item* {:class (stl/css-case :profile-dropdown-item true)
+       ;;                          :on-click    on-menu-click
+       ;;                          :on-key-down (fn [event]
+       ;;                                         (when (kbd/enter? event)
+       ;;                                           (on-menu-click event)))
+       ;;                          :on-pointer-enter on-menu-click
+       ;;                          :data-testid "about-penpot"
+       ;;                          :id          "about-penpot"}
 
-        [:div {:class (stl/css :about-penpot)}
-         [:span {:class (stl/css :item-name)} (tr "labels.about-penpot")]
-         [:span {:class (stl/css :menu-version) :title version} version]]
-        [:> icon* {:icon-id i/arrow :class (stl/css :open-arrow)}]]
+       ;;  [:div {:class (stl/css :about-penpot)}
+       ;;   [:span {:class (stl/css :item-name)} (tr "labels.about-penpot")]
+       ;;   [:span {:class (stl/css :menu-version) :title version} version]]
+       ;;  [:> icon* {:icon-id i/arrow :class (stl/css :open-arrow)}]]
 
        [:li {:class (stl/css :profile-separator)}]
 

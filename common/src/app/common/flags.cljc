@@ -72,7 +72,7 @@
     ;; enables the default cors configuration that allows all domains (currently this configuration is only used for development).
     :cors
     ;; Enables the templates dialog on Penpot dashboard.
-    :dashboard-templates-section
+    ;; :dashboard-templates-section
     ;; disabled by default. When enabled, Penpot create demo users with a 7 days expiration.
     :demo-users
     ;; disabled by default. When enabled, it displays a warning that this is a test instance and data will be deleted periodically.
@@ -154,7 +154,7 @@
    :enable-secure-session-cookies
    :enable-email-verification
    :enable-onboarding
-   :enable-dashboard-templates-section
+   ;; :enable-dashboard-templates-section
    :enable-google-fonts-provider
    :enable-component-thumbnails
    :enable-render-wasm-dpr

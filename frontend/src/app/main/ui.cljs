@@ -92,7 +92,9 @@
                   :dashboard-legacy-team-webhooks
                   :dashboard-webhooks
                   :dashboard-legacy-team-settings
-                  :dashboard-settings)]
+                  :dashboard-settings
+                  :dashboard-legacy-experiments
+                  :dashboard-experiments)]
 
     (mf/with-effect []
       (let [params {:team-id team-id
@@ -209,6 +211,7 @@
         :dashboard-libraries
         :dashboard-fonts
         :dashboard-font-providers
+        :dashboard-experiments
         :dashboard-members
         :dashboard-invitations
         :dashboard-webhooks

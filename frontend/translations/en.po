@@ -418,7 +418,7 @@ msgstr "Pin this version"
 
 #: src/app/main/ui/components/context_menu_a11y.cljs:288, src/app/main/ui/dashboard/sidebar.cljs:548
 msgid "dashboard.default-team-name"
-msgstr "Your Penpot"
+msgstr "Your Pipeguru"
 
 #: src/app/main/ui/dashboard/sidebar.cljs:476
 msgid "dashboard.delete-team"
@@ -486,7 +486,7 @@ msgstr "Add a Library or a Template"
 
 #: src/app/main/ui/dashboard/placeholder.cljs:43, src/app/main/ui/dashboard/placeholder.cljs:134
 msgid "dashboard.empty-project.create"
-msgstr "Create new file"
+msgstr "Create Blank Flow"
 
 #: src/app/main/ui/dashboard/placeholder.cljs:61
 msgid "dashboard.empty-project.explore"
@@ -660,7 +660,15 @@ msgstr ""
 
 #: src/app/main/ui/dashboard/import.cljs:464, src/app/main/ui/dashboard/project_menu.cljs:109
 msgid "dashboard.import"
-msgstr "Import Penpot files"
+msgstr "Import Penpot file"
+
+#: src/app/main/ui/dashboard/project_menu.cljs:117
+msgid "dashboard.import-github"
+msgstr "Import from GitHub"
+
+#: src/app/main/ui/dashboard/project_menu.cljs:88
+msgid "dashboard.import-github-coming-soon"
+msgstr "Import from GitHub - Coming Soon"
 
 #: src/app/main/ui/dashboard/import.cljs:293, src/app/worker/import.cljs:121, src/app/worker/import.cljs:124
 msgid "dashboard.import.analyze-error"
@@ -792,11 +800,11 @@ msgstr "Move to other team"
 
 #: src/app/main/ui/dashboard/files.cljs:106, src/app/main/ui/dashboard/projects.cljs:252, src/app/main/ui/dashboard/projects.cljs:253
 msgid "dashboard.new-file"
-msgstr "+ New File"
+msgstr "+ New Blank Flow"
 
 #: src/app/main/data/dashboard.cljs:495, src/app/main/data/dashboard.cljs:607
 msgid "dashboard.new-file-prefix"
-msgstr "New File"
+msgstr "New Blank Flow"
 
 #: src/app/main/ui/dashboard/projects.cljs:60
 msgid "dashboard.new-project"
@@ -1136,7 +1144,7 @@ msgstr "Your name"
 
 #: src/app/main/ui/dashboard/file_menu.cljs:40, src/app/main/ui/dashboard/fonts.cljs:42, src/app/main/ui/dashboard/libraries.cljs:55, src/app/main/ui/dashboard/projects.cljs:347, src/app/main/ui/dashboard/search.cljs:48, src/app/main/ui/dashboard/sidebar.cljs:301, src/app/main/ui/dashboard/team.cljs:535, src/app/main/ui/dashboard/team.cljs:805, src/app/main/ui/dashboard/team.cljs:1073, src/app/main/ui/dashboard/team.cljs:1120
 msgid "dashboard.your-penpot"
-msgstr "Your Penpot"
+msgstr "Your Pipeguru"
 
 #: src/app/main/ui/alert.cljs:35
 msgid "ds.alert-ok"
@@ -2002,7 +2010,7 @@ msgstr "Continue with"
 
 #: src/app/main/ui/viewer/login.cljs:69
 msgid "labels.continue-with-penpot"
-msgstr "You can continue with a Penpot account"
+msgstr "You can continue with a Pipeguru account"
 
 #: src/app/main/ui/components/copy_button.cljs:41
 msgid "labels.copy"
@@ -2075,7 +2083,19 @@ msgstr "Discard"
 
 #: src/app/main/ui/dashboard/file_menu.cljs:30, src/app/main/ui/dashboard/files.cljs:79, src/app/main/ui/dashboard/files.cljs:178, src/app/main/ui/dashboard/projects.cljs:227, src/app/main/ui/dashboard/projects.cljs:231, src/app/main/ui/dashboard/sidebar.cljs:724
 msgid "labels.drafts"
-msgstr "Drafts"
+msgstr "Flows"
+
+msgid "labels.experiments"
+msgstr "Experiments"
+
+msgid "dashboard.experiments.description"
+msgstr "Experimental features and prototypes"
+
+msgid "dashboard.experiments.coming-soon"
+msgstr "Coming Soon"
+
+msgid "dashboard.experiments.placeholder-text"
+msgstr "This section will contain experimental features and prototypes. Check back later for exciting new functionality!"
 
 #: src/app/main/ui/workspace/tokens/sets/context_menu.cljs:63
 msgid "labels.duplicate"
@@ -2175,7 +2195,7 @@ msgid "labels.community-contributions"
 msgstr "Community & Contributions"
 
 msgid "labels.about-penpot"
-msgstr "About Penpot"
+msgstr "About Pipeguru"
 
 #: src/app/main/ui/dashboard/sidebar.cljs:1039, src/app/main/ui/workspace/main_menu.cljs:107, src/app/main/ui/workspace/sidebar/options/menus/layout_container.cljs:1084, src/app/main/ui/workspace/sidebar/options/menus/layout_container.cljs:1109, src/app/main/ui/workspace/sidebar/options/menus/layout_container.cljs:1295
 msgid "labels.help-center"
@@ -3354,7 +3374,7 @@ msgstr "You don't have access to this file."
 
 #: src/app/main/ui/static.cljs:52, src/app/main/ui/static.cljs:239, src/app/main/ui/static.cljs:245, src/app/main/ui/static.cljs:251, src/app/main/ui/static.cljs:257, src/app/main/ui/static.cljs:266, src/app/main/ui/static.cljs:275
 msgid "not-found.no-permission.go-dashboard"
-msgstr "Go to your Penpot"
+msgstr "Go to your Pipeguru"
 
 #: src/app/main/ui/static.cljs:263, src/app/main/ui/static.cljs:272
 msgid "not-found.no-permission.if-approves"
@@ -4734,31 +4754,31 @@ msgstr "If you'd like to increase this limit, [upgrade your plan|target:self](%s
 
 #: src/app/main/ui/dashboard/files.cljs:180
 msgid "title.dashboard.files"
-msgstr "%s - Penpot"
+msgstr "%s - Pipeguru"
 
 #: src/app/main/ui/dashboard/fonts.cljs:46
 msgid "title.dashboard.font-providers"
-msgstr "Font Providers - %s - Penpot"
+msgstr "Font Providers - %s - Pipeguru"
 
 #: src/app/main/ui/dashboard/fonts.cljs:45
 msgid "title.dashboard.fonts"
-msgstr "Fonts - %s - Penpot"
+msgstr "Fonts - %s - Pipeguru"
 
 #: src/app/main/ui/dashboard/projects.cljs:349
 msgid "title.dashboard.projects"
-msgstr "Projects - %s - Penpot"
+msgstr "Projects - %s - Pipeguru"
 
 #: src/app/main/ui/dashboard/search.cljs:50
 msgid "title.dashboard.search"
-msgstr "Search - %s - Penpot"
+msgstr "Search - %s - Pipeguru"
 
 #: src/app/main/ui/dashboard/libraries.cljs:57
 msgid "title.dashboard.shared-libraries"
-msgstr "Shared Libraries - %s - Penpot"
+msgstr "Shared Libraries - %s - Pipeguru"
 
 #: src/app/main/ui/auth/verify_token.cljs:70, src/app/main/ui/auth.cljs:35
 msgid "title.default"
-msgstr "Penpot - Design Freedom for Teams"
+msgstr "Pipeguru - In-app Growth Experiments"
 
 #: src/app/main/ui/settings/access_tokens.cljs:278
 msgid "title.settings.access-tokens"
@@ -4766,47 +4786,47 @@ msgstr "Profile - Access tokens"
 
 #: src/app/main/ui/settings/feedback.cljs:107
 msgid "title.settings.feedback"
-msgstr "Give feedback - Penpot"
+msgstr "Give feedback - Pipeguru"
 
 #: src/app/main/ui/settings/notifications.cljs:45
 msgid "title.settings.notifications"
-msgstr "Notifications - Penpot"
+msgstr "Notifications - Pipeguru"
 
 #: src/app/main/ui/settings/options.cljs:83
 msgid "title.settings.options"
-msgstr "Settings - Penpot"
+msgstr "Settings - Pipeguru"
 
 #: src/app/main/ui/settings/password.cljs:103
 msgid "title.settings.password"
-msgstr "Password - Penpot"
+msgstr "Password - Pipeguru"
 
 #: src/app/main/ui/settings/profile.cljs:124
 msgid "title.settings.profile"
-msgstr "Profile - Penpot"
+msgstr "Profile - Pipeguru"
 
 #: src/app/main/ui/dashboard/team.cljs:803
 msgid "title.team-invitations"
-msgstr "Invitations - %s - Penpot"
+msgstr "Invitations - %s - Pipeguru"
 
 #: src/app/main/ui/dashboard/team.cljs:533
 msgid "title.team-members"
-msgstr "Members - %s - Penpot"
+msgstr "Members - %s - Pipeguru"
 
 #: src/app/main/ui/dashboard/team.cljs:1118
 msgid "title.team-settings"
-msgstr "Settings - %s - Penpot"
+msgstr "Settings - %s - Pipeguru"
 
 #: src/app/main/ui/dashboard/team.cljs:1071
 msgid "title.team-webhooks"
-msgstr "Webhooks - %s - Penpot"
+msgstr "Webhooks - %s - Pipeguru"
 
 #: src/app/main/ui/viewer.cljs:423
 msgid "title.viewer"
-msgstr "%s - View mode - Penpot"
+msgstr "%s - View mode - Pipeguru"
 
 #: src/app/main/ui/workspace.cljs:232
 msgid "title.workspace"
-msgstr "%s - Penpot"
+msgstr "%s - Pipeguru"
 
 #: src/app/main/ui.cljs:138
 #, unused
