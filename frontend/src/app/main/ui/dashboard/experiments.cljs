@@ -7,7 +7,9 @@
 (ns app.main.ui.dashboard.experiments
   (:require-macros [app.main.style :as stl])
   (:require
+   [app.util.dom :as dom]
    [app.util.i18n :as i18n :refer [tr]]
+   [app.util.keyboard :as kbd]
    [rumext.v2 :as mf]))
 
 (mf/defc header*
@@ -16,7 +18,8 @@
   [{:keys [team]}]
   [:header {:class (stl/css :dashboard-header) :data-testid "experiments-header"}
    [:div {:class (stl/css :dashboard-title)}
-    [:h1 (tr "labels.experiments")]]])
+    [:h1 (tr "labels.experiments")]]
+   [:div {:class (stl/css :dashboard-header-actions)}]])
 
 (mf/defc experiments-page*
   {::mf/props :obj}

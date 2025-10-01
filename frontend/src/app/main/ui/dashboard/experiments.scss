@@ -1,0 +1,15 @@
+// Dashboard experiments page styles
+@use "refactor/common-refactor.scss" as deprecated;
+@use "common/refactor/common-dashboard";
+
+.dashboard-container {
+  flex: 1 0 0;
+  margin-right: deprecated.$s-16;
+  overflow-y: auto;
+  width: 100%;
+  border-top: deprecated.$s-1 solid var(--color-background-quaternary);
+
+  &.no-bg {
+    background: transparent;
+  }
+}

@@ -2082,7 +2082,7 @@ msgid "labels.discard"
 msgstr "Discard"
 
 #: src/app/main/ui/dashboard/file_menu.cljs:30, src/app/main/ui/dashboard/files.cljs:79, src/app/main/ui/dashboard/files.cljs:178, src/app/main/ui/dashboard/projects.cljs:227, src/app/main/ui/dashboard/projects.cljs:231, src/app/main/ui/dashboard/sidebar.cljs:724
-msgid "labels.drafts"
+msgin
 msgstr "Flows"
 
 msgid "labels.experiments"
