@@ -1,0 +1,20 @@
+
+#restart all
+./manage.sh stop-devenv && ./manage.sh run-devenv
+
+#start all
+ ./manage.sh run-devenv  
+
+
+ To stop everything now:
+
+  ./manage.sh stop-devenv
+
+  To continue tomorrow:
+
+  ./manage.sh run-devenv
+
+
+#see compile logs
+docker exec penpot-devenv-main bash -c "cd /home/penpot/penpot/frontend && yarn watch:app"
+
